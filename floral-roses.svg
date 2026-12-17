@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 430" fill="none">
+  <defs>
+    <linearGradient id="petal" x1="62" y1="87" x2="221" y2="279" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffaf5"/>
+      <stop offset=".48" stop-color="#e6cfc0"/>
+      <stop offset="1" stop-color="#b58f7c"/>
+    </linearGradient>
+    <linearGradient id="petal-light" x1="87" y1="90" x2="213" y2="257" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffdf9"/>
+      <stop offset=".7" stop-color="#eeddd1"/>
+      <stop offset="1" stop-color="#c6a592"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="65" y1="148" x2="272" y2="359" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c2b5a2"/>
+      <stop offset="1" stop-color="#8f8878"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#a99b89" stroke-linecap="round" stroke-width="2.2">
+    <path d="M259 390C220 338 197 291 176 233M258 389C270 329 262 282 241 235M259 389C203 354 145 323 95 277"/>
+    <path d="M232 339C217 326 207 315 199 300M270 326C255 316 247 304 242 291M176 300C159 293 147 282 138 268M259 361C277 352 287 339 293 322"/>
+  </g>
+  <g fill="url(#leaf)" stroke="#fbf8f3" stroke-opacity=".72" stroke-width="1.2">
+    <path d="M224 333C188 317 182 294 184 282C208 285 225 305 224 333Z"/>
+    <path d="M206 319C232 293 255 294 266 299C256 321 232 331 206 319Z"/>
+    <path d="M253 310C231 282 237 261 245 252C264 270 269 294 253 310Z"/>
+    <path d="M166 294C131 298 114 282 109 271C132 260 155 268 166 294Z"/>
+    <path d="M151 287C159 254 179 243 192 244C194 270 177 289 151 287Z"/>
+    <path d="M275 362C283 337 301 327 312 328C311 349 296 365 275 362Z"/>
+    <path d="M199 350C176 333 173 314 178 304C198 311 207 330 199 350Z"/>
+    <path d="M274 350C250 336 245 318 249 308C268 315 280 333 274 350Z"/>
+  </g>
+  <g stroke="#f8f2eb" stroke-opacity=".62" stroke-width="1">
+    <path d="M191 286C201 301 209 314 218 326M254 300C249 312 241 319 228 324M244 262C244 278 248 290 255 301M119 273C137 275 149 281 160 290M184 250C176 264 166 274 155 281M301 333C294 343 286 349 278 355M180 309C186 323 191 334 195 343M253 314C260 326 267 335 273 342"/>
+  </g>
+  <g transform="translate(185 128) rotate(-8)">
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(0)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(45)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(90)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(135)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(180)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(225)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(270)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(315)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="url(#petal-light)" transform="rotate(22)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="url(#petal-light)" transform="rotate(82)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="url(#petal-light)" transform="rotate(142)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="url(#petal-light)" transform="rotate(202)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="url(#petal-light)" transform="rotate(262)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="url(#petal-light)" transform="rotate(322)"/>
+    <path d="M-9 1C-11-8-4-16 4-15C12-14 16-6 12 1C8 8-2 9-5 3C-8-3-3-9 2-8C7-7 8-2 5 1C3 3 0 2 0 0" fill="#c39b86" stroke="#fff9f3" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(91 236) scale(.72) rotate(-18)">
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal-light)" transform="rotate(0)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(45)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal-light)" transform="rotate(90)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(135)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal-light)" transform="rotate(180)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(225)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal-light)" transform="rotate(270)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(315)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(22)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(82)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(142)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(202)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(262)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(322)"/>
+    <path d="M-9 1C-11-8-4-16 4-15C12-14 16-6 12 1C8 8-2 9-5 3C-8-3-3-9 2-8C7-7 8-2 5 1C3 3 0 2 0 0" fill="#b68e7a" stroke="#fff9f3" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(249 228) scale(.62) rotate(12)">
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(0)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal-light)" transform="rotate(45)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(90)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal-light)" transform="rotate(135)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(180)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal-light)" transform="rotate(225)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal)" transform="rotate(270)"/>
+    <ellipse cy="-23" rx="14" ry="25" fill="url(#petal-light)" transform="rotate(315)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(22)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(82)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(142)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(202)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(262)"/>
+    <ellipse cy="-13" rx="10" ry="18" fill="#ead5c7" transform="rotate(322)"/>
+    <path d="M-9 1C-11-8-4-16 4-15C12-14 16-6 12 1C8 8-2 9-5 3C-8-3-3-9 2-8C7-7 8-2 5 1C3 3 0 2 0 0" fill="#c39b86" stroke="#fff9f3" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
